@@ -70,27 +70,27 @@ Sources: [readme.md:82-90](https://github.com/Dark-Athena/PlsqlRewrite4GaussDB-w
 ```mermaid
 graph LR
     subgraph "Entry_Points" ["System Entry Points"]
-        CLI["`PlSqlRewriter.main()`<br/>Command Line Interface"]
-        WebEntry["`PlsqlRewrite4GaussdbWebApplication`<br/>Web Application Entry"]
-        RestAPI["`@RestController`<br/>API Endpoints"]
+        CLI["PlSqlRewriter.main()<br/>Command Line Interface"]
+        WebEntry["PlsqlRewrite4GaussdbWebApplication<br/>Web Application Entry"]
+        RestAPI["@RestController<br/>API Endpoints"]
     end
     
     subgraph "Processing_Core" ["Processing Core"]
-        MainRewriter["`PlSqlRewriter.java`<br/>Primary Processing Engine"]
-        Visitor["`PlSqlBaseVisitor`<br/>AST Traversal"]
-        TokenRewriter["`TokenStreamRewriter`<br/>Output Generation"]
+        MainRewriter["PlSqlRewriter.java<br/>Primary Processing Engine"]
+        Visitor["PlSqlBaseVisitor<br/>AST Traversal"]
+        TokenRewriter["TokenStreamRewriter<br/>Output Generation"]
     end
     
     subgraph "Configuration" ["Configuration System"]
-        ConfigProps["`config/*.properties`<br/>50+ Mapping Files"]
-        YamlRules["`config/*.yaml`<br/>Pattern Rules"]
-        LoaderClass["`ConfigurationLoader`<br/>Runtime Config Management"]
+        ConfigProps["config/*.properties<br/>50+ Mapping Files"]
+        YamlRules["config/*.yaml<br/>Pattern Rules"]
+        LoaderClass["ConfigurationLoader<br/>Runtime Config Management"]
     end
     
     subgraph "File_Management" ["File Management"]
-        ProjectEntity["`Project.java`<br/>Data Model"]
-        FileService["`FileService.java`<br/>I/O Operations"]
-        ArchiveHandler["`ArchiveExtractor.java`<br/>ZIP/Archive Processing"]
+        ProjectEntity["Project.java<br/>Data Model"]
+        FileService["FileService.java<br/>I/O Operations"]
+        ArchiveHandler["ArchiveExtractor.java<br/>ZIP/Archive Processing"]
     end
     
     CLI --> MainRewriter
