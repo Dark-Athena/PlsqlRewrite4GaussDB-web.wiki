@@ -24,7 +24,6 @@ This documentation site supports:
 - 🖼️ Image zoom viewing
 - 📋 One-click code copying
 - 📄 Page navigation
-- 🌐 Chinese/English switching
 
 ---
 
