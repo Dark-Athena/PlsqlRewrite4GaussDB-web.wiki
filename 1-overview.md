@@ -133,19 +133,19 @@ The system provides dual access methods to accommodate different user workflows:
 graph TD
     UserInput["`User Input`"] --> InterfaceChoice{"`Interface Selection`"}
     
-    InterfaceChoice -->|"CLI Usage"| CommandLine["`java -jar plsql-rewriter.jar`<br/>Direct File Processing"]
-    InterfaceChoice -->|"Web Interface"| WebAccess["`http://127.0.0.1:8080`<br/>Browser-based Access"]
+    InterfaceChoice -->|"CLI Usage"| CommandLine["java -jar plsql-rewriter.jar<br/>Direct File Processing"]
+    InterfaceChoice -->|"Web Interface"| WebAccess["http://127.0.0.1:8080<br/>Browser-based Access"]
     
-    CommandLine --> SingleFile["`Single File Conversion`<br/>input.sql → output.sql"]
-    CommandLine --> BatchProcess["`Batch Processing`<br/>Directory → Directory with Threading"]
+    CommandLine --> SingleFile["Single File Conversion<br/>input.sql → output.sql"]
+    CommandLine --> BatchProcess["Batch Processing<br/>Directory → Directory with Threading"]
     
-    WebAccess --> ProjectMgmt["`Project Management`<br/>Upload/Monitor/Download"]
-    WebAccess --> OnlineConvert["`Online SQL Conversion`<br/>Real-time Transformation"]
+    WebAccess --> ProjectMgmt["Project Management<br/>Upload/Monitor/Download"]
+    WebAccess --> OnlineConvert["Online SQL Conversion<br/>Real-time Transformation"]
     
-    SingleFile --> PlSqlRewriterMain["`PlSqlRewriter.main()`"]
+    SingleFile --> PlSqlRewriterMain["PlSqlRewriter.main()"]
     BatchProcess --> PlSqlRewriterMain
-    ProjectMgmt --> ProjectController["`ProjectController.java`"]
-    OnlineConvert --> SqlController["`SqlController.java`"]
+    ProjectMgmt --> ProjectController["ProjectController.java"]
+    OnlineConvert --> SqlController["SqlController.java"]
     
     ProjectController --> PlSqlRewriterMain
     SqlController --> PlSqlRewriterMain
