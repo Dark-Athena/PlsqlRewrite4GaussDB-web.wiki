@@ -1,6 +1,6 @@
 <!-- English Documentation Navigation -->
 
-* [Home](README)
+* [Home](Home)
 
 * [Overview](1-overview)
   * [System Architecture](1.1-system-architecture)
